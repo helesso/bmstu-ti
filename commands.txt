@@ -1,2 +1,7 @@
 git init — создать репозиторий.
 git status — проверить изменения.
+git add . — поместить изменения в индекс.
+git diff --staged — сравнить индекс с последним коммитом.
+git commit -m "Описание" — записать изменения.
+git log --oneline — посмотреть историю.
+git push -u origin main — отправить ветку main в origin.
